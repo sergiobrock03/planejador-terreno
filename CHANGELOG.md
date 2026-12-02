@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## V5.4 — interface móvel e PWA
+
+- Gestos de pinça e pan com dois dedos, com cancelamento do arraste de objetos.
+- Painel de propriedades recolhível, vista ampliada e controles adaptativos.
+- Manifesto, ícone e service worker para instalação e cache offline.
+- Formato JSON e armazenamento local preservados.
+- Validação em dispositivos reais pendente.
+
 ## V5.3.1 — primeira versão pública
 
 - Publicação do HTML no repositório.
