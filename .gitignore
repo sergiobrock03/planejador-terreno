@@ -1,0 +1,13 @@
+# Dados locais e propostas particulares
+*.json
+*.pdf
+*.kml
+*.kmz
+private/
+local/
+.env
+.env.*
+!.env.example
+# Arquivos temporários
+.DS_Store
+Thumbs.db
