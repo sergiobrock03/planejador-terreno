@@ -372,8 +372,9 @@ if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.service
 // V5.5 cloud sync — opt-in, per-user RLS, compare-and-swap revisions.
 (()=> {
 const key='planner.cloud.config.v1',metaKey='planner.cloud.baseline.v1';
-let config={},session=null,busy=false,timer=null,conflict=false,baseline=null;
-try{config=JSON.parse(localStorage.getItem(key)||'{}')}catch(_){}
+const cloudDefaults={"url":"https://oedzmhkqnjnztdjzogxb.supabase.co","key":"sb_publishable_kLK7ITK5j2UyMMyMpb4otA_g5CCJvWM"};
+let config={...cloudDefaults},session=null,busy=false,timer=null,conflict=false,baseline=null;
+try{config={...cloudDefaults,...JSON.parse(localStorage.getItem(key)||'{}')}}catch(_){}
 const dock=document.createElement('details');dock.className='uiGroup';dock.id='cloudSync';
 dock.innerHTML='<summary>☁ Sincronização privada</summary><div class="uiGroupBody"><p class="small">Configure o mesmo projeto Supabase em cada dispositivo. Os dados só são enviados após login e confirmação inicial.</p><label>URL do projeto<input id="cloudUrl" type="url" placeholder="https://projeto.supabase.co"></label><label>Chave pública (sb_publishable)<input id="cloudKey" autocomplete="off"></label><label>E-mail<input id="cloudEmail" type="email" autocomplete="username"></label><label>Senha<input id="cloudPassword" type="password" autocomplete="current-password"></label><div class="toolbar"><button id="cloudLogin">Entrar</button><button id="cloudLogout" disabled>Sair</button><button id="cloudNow" disabled>Sincronizar agora</button></div><label><input type="checkbox" id="cloudAuto" checked> Sincronizar automaticamente enquanto conectado</label><p id="cloudStatus" class="small" role="status">Modo local — sem envio à nuvem.</p><div id="cloudConflict" hidden><p>Há versões diferentes. Exporte um backup antes de escolher.</p><div class="toolbar"><button id="cloudBackup">Exportar backup local</button><button id="cloudPull">Usar versão da nuvem</button><button id="cloudPush">Usar versão local</button></div></div></div>';
 document.querySelector('.projectBar').after(dock);
