@@ -2,7 +2,7 @@
 
 Ferramenta de estudo arquitetônico, modelagem de coberturas e análise solar, executada no navegador.
 
-## Versão atual — V5.6.2
+## Versão atual — V5.6.3
 
 Primeira versão pública, com terreno e ambientes fictícios de exemplo. As dimensões do terreno, os recuos, a latitude e a meta de área construída são configuráveis no módulo **Terreno**.
 
@@ -34,7 +34,7 @@ Use dois dedos para zoom e movimentação da vista. Use o botão Instalar aplica
 
 ## Mobiliário (V5.6)
 
-O catálogo contém 67 itens com dimensões publicadas, fixas, fontes vinculadas e símbolos vetoriais em escala. Use Mobiliário → categoria → modelo → ambiente → Inserir modelo. É possível mover, girar, duplicar e excluir. A camada pode ser ocultada. O campo opcional furniture é salvo no JSON, propostas e sincronização. Atualize todos os dispositivos para V5.6 antes de editar propostas com mobiliário: versões antigas podem descartar esse campo. Faça backup JSON. Colchões não incluem estruturas; mesas não incluem cadeiras. Alertas geométricos não verificam folgas regulamentares ou espessuras reais das paredes. Teste funcional em dispositivos ainda pendente.
+O catálogo contém 72 itens com dimensões publicadas, fixas, fontes vinculadas e símbolos vetoriais em escala. Use Mobiliário → categoria → modelo → ambiente → Inserir modelo. É possível mover, girar, duplicar e excluir. A camada pode ser ocultada. O campo opcional furniture é salvo no JSON, propostas e sincronização. Atualize todos os dispositivos para V5.6 antes de editar propostas com mobiliário: versões antigas podem descartar esse campo. Faça backup JSON. Colchões não incluem estruturas; mesas não incluem cadeiras. Alertas geométricos não verificam folgas regulamentares ou espessuras reais das paredes. Teste funcional em dispositivos ainda pendente.
 
 ### Conjuntos de jantar (V5.6.1)
 
@@ -43,3 +43,7 @@ Sete conjuntos agrupam mesas e cadeiras de dimensões comerciais publicadas. Os 
 ### Veículos e equipamentos (V5.6.2)
 
 16 novos modelos (67 no total), incluindo Onix hatch e Plus 2024, T-Cross 2024, Toro Ultra MHEV 2027, S10 cabine simples 4x4 2024, CG 160 Fan 2026 e PCX 2026. A largura dos cinco novos automóveis inclui retrovisores; a carroceria é desenhada separadamente em escala. A largura nominal das motocicletas é a publicada pela Honda. Também foram incluídos eletrodomésticos, cubas, cooktops e escrivaninhas. Os símbolos são esquemáticos; não incluem abertura de portas ou folgas de instalação e manobra. Todos os 51 registros anteriores foram preservados. Atualize todos os dispositivos antes de salvar novos modelos. Sintaxe e integridade dos registros verificadas; testes de interface e sincronização pendentes.
+
+### Mesas redondas e vértices de cobertura (V5.6.3)
+
+Cinco conjuntos redondos com 4, 6 e 8 lugares, de dimensões típicas, sem fabricante específico. Cadeiras parcialmente recolhidas; sem folga adicional. Envelope retangular conservador para colisões. Em Coberturas, selecione um bloco e clique Editar vértices: arraste ou informe X/Y, insira um vértice após o selecionado, exclua ou restaure o retângulo. Limite de 3 a 64 vértices, polígonos simples. O contorno recorta as superfícies do retângulo de referência (plana, uma, duas ou quatro águas); projeção, área inclinada e malha de sombras consideram o recorte. O perfil esquemático do painel continua sendo o do retângulo de referência; não há cálculo automático de rincões, espigões ou encontros. Os contornos são salvos no campo opcional p de cada cobertura. Atualize todos os dispositivos antes de editar. Testes de sintaxe, projeção de polígono em L rotacionado, preservação dos demais vértices ao mover um e envelopes redondos realizados; teste completo de interface pendente.
