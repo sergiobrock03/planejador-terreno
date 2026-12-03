@@ -2,7 +2,7 @@
 
 Ferramenta de estudo arquitetônico, modelagem de coberturas e análise solar, executada no navegador.
 
-## Versão atual — V5.6
+## Versão atual — V5.6.1
 
 Primeira versão pública, com terreno e ambientes fictícios de exemplo. As dimensões do terreno, os recuos, a latitude e a meta de área construída são configuráveis no módulo **Terreno**.
 
@@ -34,4 +34,8 @@ Use dois dedos para zoom e movimentação da vista. Use o botão Instalar aplica
 
 ## Mobiliário (V5.6)
 
-O catálogo inicial contém 26 itens com dimensões publicadas, fixas, fontes vinculadas e símbolos vetoriais em escala. Use Mobiliário → categoria → modelo → ambiente → Inserir modelo. É possível mover, girar, duplicar e excluir. A camada pode ser ocultada. O campo opcional furniture é salvo no JSON, propostas e sincronização. Atualize todos os dispositivos para V5.6 antes de editar propostas com mobiliário: versões antigas podem descartar esse campo. Faça backup JSON. Colchões não incluem estruturas; mesas não incluem cadeiras. Alertas geométricos não verificam folgas regulamentares ou espessuras reais das paredes. Teste funcional em dispositivos ainda pendente.
+O catálogo contém 51 itens com dimensões publicadas, fixas, fontes vinculadas e símbolos vetoriais em escala. Use Mobiliário → categoria → modelo → ambiente → Inserir modelo. É possível mover, girar, duplicar e excluir. A camada pode ser ocultada. O campo opcional furniture é salvo no JSON, propostas e sincronização. Atualize todos os dispositivos para V5.6 antes de editar propostas com mobiliário: versões antigas podem descartar esse campo. Faça backup JSON. Colchões não incluem estruturas; mesas não incluem cadeiras. Alertas geométricos não verificam folgas regulamentares ou espessuras reais das paredes. Teste funcional em dispositivos ainda pendente.
+
+### Conjuntos de jantar (V5.6.1)
+
+Sete conjuntos agrupam mesas e cadeiras de dimensões comerciais publicadas. Os envelopes são calculados com as cadeiras junto às bordas, inteiramente fora do tampo, sem folga adicional para circulação. As peças são movidas, giradas e duplicadas em conjunto; colisões usam o envelope retangular conservador. São composições de planejamento, não necessariamente kits vendidos juntos. Os 26 IDs originais foram preservados. Atualize todos os dispositivos antes de utilizar novos modelos. Teste de interface e sincronização dos novos objetos pendente.
