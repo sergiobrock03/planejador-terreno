@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## V5.6.3 — conjuntos redondos e contornos de cobertura
+
+- 72 modelos (+5 conjuntos redondos de dimensões típicas).
+- Edição, inserção e exclusão de vértices, coordenadas e retorno a retângulo.
+- Contorno livre salvo por cobertura; recorte de águas, área e malha de sombras. Sem cálculo automático de encontros, rincões e espigões.
+- Testes geométricos e sintaxe realizados; teste de interface pendente.
+
 ## V5.6.2 — veículos e equipamentos
 
 - 67 modelos (+16), incluindo cinco novos automóveis, duas motocicletas, cinco equipamentos de cozinha, uma cuba de banheiro e três escrivaninhas.
