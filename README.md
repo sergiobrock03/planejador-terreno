@@ -2,7 +2,7 @@
 
 Ferramenta de estudo arquitetônico, modelagem de coberturas e análise solar, executada no navegador.
 
-## Versão atual — V5.4
+## Versão atual — V5.6
 
 Primeira versão pública, com terreno e ambientes fictícios de exemplo. As dimensões do terreno, os recuos, a latitude e a meta de área construída são configuráveis no módulo **Terreno**.
 
@@ -17,7 +17,7 @@ Os parâmetros são armazenados por proposta no navegador. Os arquivos JSON anti
 
 ## Privacidade
 
-O repositório é público. Não inclua propostas reais, documentos, endereços ou coordenadas particulares em commits. Os dados de exemplo do código são fictícios. As propostas permanecem no armazenamento local do navegador, sem sincronização automática entre dispositivos.
+O repositório é público. Não inclua propostas reais, documentos, endereços ou coordenadas particulares em commits. Os dados de exemplo do código são fictícios. As propostas permanecem no armazenamento local e, se o usuário autenticar e habilitar a sincronização, também no Supabase privado por conta.
 
 ## Limitações
 
@@ -31,3 +31,7 @@ Consulte [CHANGELOG.md](CHANGELOG.md) e [ROADMAP.md](ROADMAP.md).
 ## Celular e tablet
 
 Use dois dedos para zoom e movimentação da vista. Use o botão Instalar aplicativo ou o menu do navegador. O acesso offline depende do primeiro carregamento online e da ativação do service worker. Exporte backups JSON regularmente.
+
+## Mobiliário (V5.6)
+
+O catálogo inicial contém 26 itens com dimensões publicadas, fixas, fontes vinculadas e símbolos vetoriais em escala. Use Mobiliário → categoria → modelo → ambiente → Inserir modelo. É possível mover, girar, duplicar e excluir. A camada pode ser ocultada. O campo opcional furniture é salvo no JSON, propostas e sincronização. Atualize todos os dispositivos para V5.6 antes de editar propostas com mobiliário: versões antigas podem descartar esse campo. Faça backup JSON. Colchões não incluem estruturas; mesas não incluem cadeiras. Alertas geométricos não verificam folgas regulamentares ou espessuras reais das paredes. Teste funcional em dispositivos ainda pendente.
