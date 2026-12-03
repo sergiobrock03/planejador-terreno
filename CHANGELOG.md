@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## V5.6.2 — veículos e equipamentos
+
+- 67 modelos (+16), incluindo cinco novos automóveis, duas motocicletas, cinco equipamentos de cozinha, uma cuba de banheiro e três escrivaninhas.
+- Veículos com largura total publicada incluindo retrovisores e desenho separado da carroceria; símbolos para SUV, sedã, picapes e motocicletas.
+- Novos itens com dimensões fixas e links de origem. Preserva os 51 registros anteriores.
+- Sintaxe e integridade do catálogo verificadas; teste funcional no navegador pendente.
+
 ## V5.6.1 — catálogo ampliado
 
 - 51 modelos, incluindo sete conjuntos de jantar de 4, 6, 8 e 10 lugares.
