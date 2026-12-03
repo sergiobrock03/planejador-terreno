@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## V5.6.1 — catálogo ampliado
+
+- 51 modelos, incluindo sete conjuntos de jantar de 4, 6, 8 e 10 lugares.
+- Componentes em escala, seleção, movimentação e rotação do conjunto como um único objeto.
+- Envelope calculado a partir das dimensões publicadas da mesa e das cadeiras; sem folga adicional de circulação.
+- Preservação dos 26 IDs anteriores; sintaxe e envelopes verificados. Teste em navegador pendente.
+
 ## V5.6 — mobiliário em escala real (primeira etapa)
 
 - Catálogo de 26 itens com fontes comerciais e técnicas, dimensões fixas e símbolos vetoriais.
