@@ -1,5 +1,17 @@
 # Histórico de versões
 
+## V5.6 — mobiliário em escala real (primeira etapa)
+
+- Catálogo de 26 itens com fontes comerciais e técnicas, dimensões fixas e símbolos vetoriais.
+- Inserção por ambiente, arraste, posição numérica, rotação, duplicação e exclusão.
+- Alertas de sobreposição e contenção, camada própria, undo/redo e exportação SVG.
+- Campo opcional de mobiliário integrado ao JSON e à sincronização existente; atualizar todos os clientes antes de editar.
+- Sintaxe JavaScript verificada; teste funcional no navegador e sincronização dos objetos pendentes.
+
+## V5.5 — sincronização privada
+
+- Supabase, autenticação, revisão otimista e escolha explícita em conflitos.
+
 ## V5.4 — interface móvel e PWA
 
 - Gestos de pinça e pan com dois dedos, com cancelamento do arraste de objetos.
