@@ -1,4 +1,4 @@
-const CACHE='planejador-shell-v562-1';
+const CACHE='planejador-shell-v563-1';
 const ROOT=new URL('./',self.location.href).href;
 const SHELL=['./','./index.html','./manifest.webmanifest','./icon.svg'].map(p=>new URL(p,ROOT).href);
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL))));
