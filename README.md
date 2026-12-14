@@ -2,7 +2,7 @@
 
 Ferramenta de estudo arquitetônico, modelagem de coberturas e análise solar, executada no navegador.
 
-## Versão atual — V5.6.3
+## Versão atual — V5.7
 
 Primeira versão pública, com terreno e ambientes fictícios de exemplo. As dimensões do terreno, os recuos, a latitude e a meta de área construída são configuráveis no módulo **Terreno**.
 
@@ -47,3 +47,7 @@ Sete conjuntos agrupam mesas e cadeiras de dimensões comerciais publicadas. Os 
 ### Mesas redondas e vértices de cobertura (V5.6.3)
 
 Cinco conjuntos redondos com 4, 6 e 8 lugares, de dimensões típicas, sem fabricante específico. Cadeiras parcialmente recolhidas; sem folga adicional. Envelope retangular conservador para colisões. Em Coberturas, selecione um bloco e clique Editar vértices: arraste ou informe X/Y, insira um vértice após o selecionado, exclua ou restaure o retângulo. Limite de 3 a 64 vértices, polígonos simples. O contorno recorta as superfícies do retângulo de referência (plana, uma, duas ou quatro águas); projeção, área inclinada e malha de sombras consideram o recorte. O perfil esquemático do painel continua sendo o do retângulo de referência; não há cálculo automático de rincões, espigões ou encontros. Os contornos são salvos no campo opcional p de cada cobertura. Atualize todos os dispositivos antes de editar. Testes de sintaxe, projeção de polígono em L rotacionado, preservação dos demais vértices ao mover um e envelopes redondos realizados; teste completo de interface pendente.
+
+### Fotovoltaico (V5.7)
+
+Crie uma cobertura, escolha a face, modelo comercial, retrato/paisagem, afastamento e espaçamento. Em lajes, escolha azimute geográfico e inclinação dos suportes; em águas inclinadas, os painéis acompanham a face. A distribuição por malha respeita o contorno, o afastamento e colisões, mas não maximiza globalmente a potência. Painéis são vinculados à cobertura em coordenadas locais; alterações podem invalidar a posição, sem exclusão automática. O modelo inclui até 250 painéis, sombras diretas amostradas de coberturas, paredes, muros, beirais e outros painéis. A estimativa mensal exige irradiação horizontal diária média para os 12 meses, via entrada manual ou consulta opcional NASA POWER (somente coordenadas arredondadas enviadas). Usa dia representativo, transposição isotrópica, fração difusa e PR configuráveis, albedo 0,2. Não é dimensionamento elétrico, estrutural ou previsão bancável. Dados e layout são salvos no campo opcional pv, exportados em JSON/SVG e integrados à sincronização existente. Atualize todos os dispositivos antes de editar. Testes de sintaxe, dimensão 3D, distribuição em quatro tipos de telhado e balanço energético horizontal com e sem sombra realizados. Teste completo no navegador, consulta NASA e sincronização ainda pendentes.
