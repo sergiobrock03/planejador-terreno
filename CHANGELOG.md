@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## V5.7 — fotovoltaico
+
+- Três modelos comerciais com potência e dimensões verificadas; inserção, distribuição por face, movimentação e remoção.
+- Inclinação e azimute em laje, coplanar às águas inclinadas, validação de contorno e sobreposição.
+- Potência DC instalada, área de módulos, sombreamento instantâneo e estimativa mensal/anual com climatologia NASA POWER opcional ou entrada manual.
+- Camada, undo/redo, SVG, JSON e integração à sincronização; preserva propostas antigas.
+- Testes de geometria, energia e sintaxe realizados; navegador, NASA e sincronização pendentes.
+
 ## V5.6.3 — conjuntos redondos e contornos de cobertura
 
 - 72 modelos (+5 conjuntos redondos de dimensões típicas).
