@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## V5.8 — ventos e área gourmet
+
+- Módulo Ventos: perfil histórico de Lages, seleção de período para velocidade média, direções NE/ENE/SO/O e azimute/velocidade ajustáveis.
+- Rosa dos ventos e setas rotacionadas pelo norte do projeto; classificação geométrica de fachadas externas, excluindo trechos compartilhados.
+- Marcação da origem da fumaça, faixa indicativa ajustável e identificação de esquadrias que cruzam a faixa horizontal; não é simulação de dispersão real.
+- Camada independente, exportação SVG, parâmetros opcionais por proposta em solar.wind (JSON, histórico e fluxo de sincronização existente), cache offline atualizado.
+- Testes de sintaxe, orientação, geometria, origem, calmaria e estado em Node concluídos; navegador real e sincronização pendentes.
+
 ## V5.7 — fotovoltaico
 
 - Três modelos comerciais com potência e dimensões verificadas; inserção, distribuição por face, movimentação e remoção.

@@ -2,7 +2,7 @@
 
 Ferramenta de estudo arquitetônico, modelagem de coberturas e análise solar, executada no navegador.
 
-## Versão atual — V5.7
+## Versão atual — V5.8
 
 Primeira versão pública, com terreno e ambientes fictícios de exemplo. As dimensões do terreno, os recuos, a latitude e a meta de área construída são configuráveis no módulo **Terreno**.
 
@@ -51,3 +51,13 @@ Cinco conjuntos redondos com 4, 6 e 8 lugares, de dimensões típicas, sem fabri
 ### Fotovoltaico (V5.7)
 
 Crie uma cobertura, escolha a face, modelo comercial, retrato/paisagem, afastamento e espaçamento. Em lajes, escolha azimute geográfico e inclinação dos suportes; em águas inclinadas, os painéis acompanham a face. A distribuição por malha respeita o contorno, o afastamento e colisões, mas não maximiza globalmente a potência. Painéis são vinculados à cobertura em coordenadas locais; alterações podem invalidar a posição, sem exclusão automática. O modelo inclui até 250 painéis, sombras diretas amostradas de coberturas, paredes, muros, beirais e outros painéis. A estimativa mensal exige irradiação horizontal diária média para os 12 meses, via entrada manual ou consulta opcional NASA POWER (somente coordenadas arredondadas enviadas). Usa dia representativo, transposição isotrópica, fração difusa e PR configuráveis, albedo 0,2. Não é dimensionamento elétrico, estrutural ou previsão bancável. Dados e layout são salvos no campo opcional pv, exportados em JSON/SVG e integrados à sincronização existente. Atualize todos os dispositivos antes de editar. Testes de sintaxe, dimensão 3D, distribuição em quatro tipos de telhado e balanço energético horizontal com e sem sombra realizados. Teste completo no navegador, consulta NASA e sincronização ainda pendentes.
+
+
+## Ventos e dispersão indicativa (V5.8)
+
+- Abra **Ventos**; use o perfil histórico de Lages ou um cenário manual. O azimute indica **de onde** vem o vento, em relação ao norte geográfico configurado no projeto; as setas mostram para onde ele vai. Norte magnético implica orientação aproximada.
+- NE/ENE são as direções predominantes descritas na série [INMET 2015–2020 (estação A865)](https://aerokiriri.com/estacao-meteorologica-de-lages-sc-ventos/). A velocidade média anual e as médias sazonais simples provêm da tabela 41 da [Avaliação Integrada do Rio Caveiras (INMET 1981–2010)](https://www.lages.sc.gov.br/source/edital/comunicacao/1618858558694314232607dd23e8b77a.pdf#page=153). Não há frequências sazonais quantificadas; a direção é selecionada pelo usuário, não inferida por estação.
+- As faces externas são divididas geometricamente nas interseções entre polígonos e classificadas pelo produto escalar da normal com a direção de origem do vento. Limites: > 0,25 barlavento, < -0,25 sotavento, caso contrário lateral. Paredes compartilhadas são omitidas. Os comprimentos não representam áreas expostas nem pressão de vento.
+- Marque a posição da churrasqueira ou da saída da chaminé na planta e ajuste o alcance **ilustrativo** da faixa de transporte (±15°); as esquadrias cadastradas que intersectam a faixa no plano são listadas. O ponto permanece fixo ao terreno, não acompanha um cômodo. Não altera ambientes nem dimensiona chaminés.
+- A camada pode permanecer visível em outros módulos, ser ocultada em Camadas e ser exportada no SVG. O campo opcional solar.wind é salvo por proposta, no JSON, com desfazer/refazer, e pelo mecanismo de sincronização existente. Faça backup e atualize todos os dispositivos antes de editar com esta versão; clientes antigos podem descartar o campo.
+- Não é CFD, previsão meteorológica, estudo de dispersão, laudo de conforto ou segurança. Não estima obstáculos, turbulência, altura da fumaça, concentrações, qualidade do ar ou recirculação. Utilize projeto profissional de exaustão e ventilação. Testes automatizados de geometria e estado: `node tests/wind-core.cjs`. Teste de interface em navegador real e sincronização ainda pendente.
