@@ -828,7 +828,7 @@ v6Files.body.append(v6FileTools,$('file'));v6Files.body.append(v6Make('p','','sm
 v6Project.append(v6Files.d);
 const v6Cloud=v6Details('v6Sync','Sincronização privada',false);
 if($('cloudSync')){v6Cloud.d.remove();v6Project.append($('cloudSync'))}else{v6Cloud.body.append(v6Make('p','','small','Desativada neste ambiente de testes para proteger seus projetos da nuvem. A V5.8 continua sincronizando normalmente.'));v6Project.append(v6Cloud.d)}
-const v6Advanced=v6Details('v6ProjectAdvanced','Avançado',false);v6Advanced.body.append($('reset'));$('reset').textContent='Restaurar ambientes de exemplo';$('reset').classList.add('v6Danger');v6Advanced.body.append(v6Make('p','','small','Altera somente a proposta de teste ativa. É possível desfazer.'));v6Project.append(v6Advanced.d);
+const v6Advanced=v6Details('v6ProjectAdvanced','Avançado',false);const v6Reset=$('reset');v6Reset.textContent='Restaurar ambientes de exemplo';v6Reset.classList.add('v6Danger');v6Advanced.body.append(v6Reset);v6Advanced.body.append(v6Make('p','','small','Altera somente a proposta de teste ativa. É possível desfazer.'));v6Project.append(v6Advanced.d);
 v6Canvas.querySelector('.globalTools')?.remove();for(let p of [...v6Canvas.children])if(p.tagName==='P'&&p.classList.contains('small'))p.remove();
 // Group navigation: the existing module buttons retain their IDs, data attributes and handlers.
 v6Menu.replaceChildren();v6Menu.setAttribute('aria-label','Grupos de trabalho');
